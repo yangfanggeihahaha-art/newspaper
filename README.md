@@ -2,6 +2,22 @@
 
 用于历史手稿、旧报刊与扫描书籍的逐格校对工具。支持横排和竖排、按页续录、刊本核字，以及导出 Word 和供二审核对的 PDF。
 
+## 安装到 AI
+
+把下面这句话发给能运行终端的 AI 助手。
+
+> 请从 https://github.com/yangfanggeihahaha-art/newspaper 安装 Newspaper V 1.0 技能，技能名是 `union-manuscript-review`。保留完整的 `SKILL.md`、`assets/`、`references/`、`scripts/` 和 `agents/`，并确认技能能被发现。
+
+也可以在目标项目用 Node.js 和 Git 安装到 Codex。
+
+```sh
+npx skills add https://github.com/yangfanggeihahaha-art/newspaper --skill union-manuscript-review -a codex -y --copy
+```
+
+安装后可在新会话中输入 `$union-manuscript-review`，附上原稿和页码。上面的命令安装到当前项目。跨项目使用可加 `--global`。[安装器文档](https://github.com/vercel-labs/skills/blob/main/docs/commands.md)
+
+WorkBuddy 用户可下载[技能 ZIP](https://github.com/yangfanggeihahaha-art/newspaper/releases/download/v1.0.0/newspaper-skill-v1.0.0.zip)，在「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」导入整个 ZIP。[WorkBuddy 技能文档](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)
+
 ## 快速开始
 
 1. 点击 GitHub 上的 **Code → Download ZIP**，解压后双击 `assets/review-editor.html`，用 Edge 或 Chrome 打开。
