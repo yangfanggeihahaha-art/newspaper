@@ -1,0 +1,20 @@
+[
+  {
+    "source_pdf": "00000055-02-08.pdf",
+    "source_sha256": "51f9116267382bd286364b17fac80c7a3f1d9b91d5acd5bd5b502ced5f6fa967",
+    "title": "沙面慘殺案",
+    "kind": "汇编刊本",
+    "catalog_id": "SSID-11379944",
+    "scan_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/SSID-11379944_%E6%B2%99%E9%9D%A2%E6%85%98%E6%AE%BA%E6%A1%88.pdf",
+    "verified_locations": [
+      {
+        "source_pdf_page": 1,
+        "handwritten_page": "81",
+        "edition_pdf_page": 75,
+        "edition_printed_page": "69",
+        "anchors": ["據各方報告", "其準備恫嚇"],
+        "note": "此页首段和调查委员名单开头对应；跨入下一刊本页及后续手稿页时按前后句继续定位。"
+      }
+    ]
+  }
+]

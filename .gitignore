@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.env
+.env.*
+/work/
+/outputs/
+/assets/official-fonts.zip
+/assets/official-format-template.docx
